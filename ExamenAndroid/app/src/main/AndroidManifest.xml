@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Necesario para que Retrofit pueda hacer peticiones de red (Ejercicio 2) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".ExamenApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.ExamenAndroid">
+        <activity
+            android:name=".login.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Menú al que se navega tras el login. No es exported: solo se abre desde la propia app -->
+        <activity
+            android:name=".menu.MenuActivity"
+            android:exported="false" />
+
+        <!-- Ejercicio 1: lista de empleados (Firestore) -->
+        <activity
+            android:name=".ejercicio1.Exercise1Activity"
+            android:exported="false" />
+
+        <!-- Ejercicio 2: lista de pizzas (Retrofit) -->
+        <activity
+            android:name=".ejercicio2.Exercise2Activity"
+            android:exported="false" />
+
+        <!-- Ejercicio 3: preferencias de usuario (SharedPreferences) -->
+        <activity
+            android:name=".ejercicio3.UserPreferencesActivity"
+            android:exported="false" />
+
+        <!-- Ejercicio 4: lista de películas (Retrofit + DevsAPIHub) -->
+        <activity
+            android:name=".ejercicio4.Exercise4Activity"
+            android:exported="false" />
+
+        <!-- Ejercicio 5: lista de publicaciones (Retrofit + JSONPlaceholder) -->
+        <activity
+            android:name=".ejercicio5.Exercise5Activity"
+            android:exported="false" />
+
+        <!-- Ejercicio 6: lista de personajes (Retrofit + Rick and Morty) -->
+        <activity
+            android:name=".ejercicio6.Exercise6Activity"
+            android:exported="false" />
+
+        <!-- Ejercicio 7: demostración del ciclo de vida de una Activity -->
+        <activity
+            android:name=".ejercicio7.LifecycleActivity"
+            android:exported="false" />
+
+        <!-- Ejercicio 8: lista de personajes (Retrofit + Los Simpson) -->
+        <activity
+            android:name=".ejercicio8.Exercise8Activity"
+            android:exported="false" />
+
+        <!-- Ejercicio 8: detalle de un personaje de Los Simpson -->
+        <activity
+            android:name=".ejercicio8.SimpsonDetailActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

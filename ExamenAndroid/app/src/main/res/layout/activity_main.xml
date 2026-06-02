@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pantalla de login / registro.
+    Layout raíz ConstraintLayout que ocupa toda la pantalla. Su id "main" se usa
+    en MainActivity para aplicar el padding de las barras del sistema (edge-to-edge).
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".login.MainActivity">
+
+    <!--
+        ScrollView: permite hacer scroll si el teclado tapa los campos o la pantalla es pequeña.
+        fillViewport="true" hace que el contenido ocupe toda la altura disponible para poder centrarlo.
+        Se ancla a los cuatro lados del padre (width/height a 0dp = "match_constraints").
+    -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!--
+            Contenedor vertical de todos los elementos del formulario.
+            gravity="center_vertical" + minHeight centran el formulario verticalmente
+            cuando hay espacio de sobra.
+        -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:padding="24dp"
+            android:minHeight="600dp">
+
+            <!-- Título de la pantalla -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="@string/login_title"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <!-- Subtítulo / texto de ayuda -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"
+                android:gravity="center"
+                android:text="@string/login_subtitle"
+                android:textSize="14sp" />
+
+            <!--
+                Campo de correo. El TextInputLayout (Material) dibuja el borde, el hint flotante
+                y, sobre todo, es donde se muestran los errores de validación (setError desde Kotlin).
+            -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilEmail"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/login_email_hint"
+                app:startIconDrawable="@android:drawable/ic_dialog_email">
+
+                <!--
+                    Caja de texto real donde escribe el usuario.
+                    inputType="textEmailAddress" muestra el teclado de email;
+                    imeOptions="actionNext" hace que la tecla del teclado pase al siguiente campo.
+                -->
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textEmailAddress"
+                    android:imeOptions="actionNext"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--
+                Campo de contraseña.
+                passwordToggleEnabled="true" añade el icono del ojo para mostrar/ocultar la contraseña.
+            -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilPassword"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="@string/login_password_hint"
+                app:passwordToggleEnabled="true"
+                app:startIconDrawable="@android:drawable/ic_lock_idle_lock">
+
+                <!--
+                    inputType="textPassword" oculta los caracteres;
+                    imeOptions="actionDone" muestra la tecla "Hecho" para terminar.
+                -->
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPassword"
+                    android:imeOptions="actionDone"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Botón principal: inicia sesión (estilo relleno por defecto de Material3) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:text="@string/login_button"
+                android:textSize="16sp" />
+
+            <!--
+                Botón secundario: crear cuenta.
+                Estilo TextButton (sin fondo) para que se vea como acción secundaria frente al de login.
+            -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRegister"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/register_button" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

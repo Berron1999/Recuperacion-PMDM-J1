@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "278810743705",
+    "project_id": "fir-dam2-56264",
+    "storage_bucket": "fir-dam2-56264.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278810743705:android:30cf4aacfd24b8a05ef908",
+        "android_client_info": {
+          "package_name": "org.iesch.a08_firebasedam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "278810743705-t5s87o4c2tstro4f7fnefhn7h115j7el.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "org.iesch.a08_firebasedam",
+            "certificate_hash": "3614a81217e52e1aad580c19734b8be432ec209c"
+          }
+        },
+        {
+          "client_id": "278810743705-thk76bp0hil79tutea59ie7ilf4ii27d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "org.iesch.a08_firebasedam",
+            "certificate_hash": "8055428bf71fff213ef3b190e9b4481de807adbc"
+          }
+        },
+        {
+          "client_id": "278810743705-j2r8v8h1dilh737tgmalpitgfe8qnhjs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA77uey3a1A2SHq22_B2FQriyeWcCvPjDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "278810743705-j2r8v8h1dilh737tgmalpitgfe8qnhjs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

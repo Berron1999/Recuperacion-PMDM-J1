@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de las tarjetas del menú -->
+    <color name="card_pink">#E84A8A</color>
+    <color name="card_orange">#F5A623</color>
+    <color name="card_blue">#4A90D9</color>
+    <color name="card_green">#3DAE7C</color>
+    <color name="card_purple">#7E57C2</color>
+    <color name="card_teal">#00897B</color>
+    <color name="card_yellow">#F4C20D</color>
+
+    <!-- Estado del empleado (Ejercicio 1): activo / inactivo -->
+    <color name="status_active">#43A047</color>
+    <color name="status_inactive">#E53935</color>
+</resources>

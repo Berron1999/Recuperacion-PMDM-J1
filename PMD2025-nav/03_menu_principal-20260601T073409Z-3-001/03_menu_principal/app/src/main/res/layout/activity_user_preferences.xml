@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editTextName"
+        android:layout_width="match_parent"
+        android:layout_height="105dp"
+        android:layout_marginBottom="8dp"
+        android:hint="Nombre" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonSaveName"
+        style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_marginBottom="16dp"
+        android:text="Guardar Nombre"
+        app:cornerRadius="8dp" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchDarkMode"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="8dp"
+        android:text="Modo Oscuro" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchNotifications"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:layout_marginBottom="16dp"
+        android:text="Notificaciones" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonVolver"
+        style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="67dp"
+        android:backgroundTint="#FF0000"
+        android:text="Volver"
+        app:cornerRadius="8dp" />
+
+</LinearLayout>

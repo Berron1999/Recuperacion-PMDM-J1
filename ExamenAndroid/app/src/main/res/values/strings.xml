@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">ExamenAndroid</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_subtitle">Introduce tus credenciales para continuar</string>
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_error_email_empty">Introduce tu correo</string>
+    <string name="login_error_email_invalid">Correo no válido</string>
+    <string name="login_error_password_empty">Introduce tu contraseña</string>
+    <string name="login_error_password_short">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="login_success">Sesión iniciada correctamente</string>
+    <string name="login_failed">Error al iniciar sesión: %1$s</string>
+    <string name="login_error_user_not_found">No existe ninguna cuenta con ese correo</string>
+    <string name="login_error_wrong_password">Contraseña incorrecta</string>
+
+    <!-- Registro -->
+    <string name="register_button">Crear cuenta</string>
+    <string name="register_success">Cuenta creada correctamente</string>
+    <string name="register_error_email_in_use">Ya existe una cuenta con ese correo</string>
+    <string name="register_error_weak_password">La contraseña es demasiado débil</string>
+
+    <!-- Menú -->
+    <string name="menu_greeting">Hola %1$s</string>
+    <string name="menu_exercise_1">Firestore Database</string>
+    <string name="menu_exercise_2">API Pizzas</string>
+    <string name="menu_exercise_3">SharedPreferences</string>
+    <string name="menu_exercise_4">API Películas</string>
+    <string name="menu_exercise_5">API Posts</string>
+    <string name="menu_exercise_6">Rick and Morty</string>
+    <string name="menu_exercise_7">Ciclo de Vida</string>
+    <string name="menu_exercise_8">Los Simpson</string>
+
+    <!-- Ejercicio 1: lista de empleados (Firestore) -->
+    <string name="exercise1_title">Empleados</string>
+    <string name="exercise1_status_active">Activo</string>
+    <string name="exercise1_status_inactive">Inactivo</string>
+    <string name="exercise1_empty">No hay empleados. Pulsa + para añadir uno de ejemplo.</string>
+    <string name="exercise1_add_sample">Añadir empleado de ejemplo</string>
+    <string name="exercise1_load_error">Error al cargar los empleados: %1$s</string>
+
+    <!-- Ejercicio 2: lista de pizzas (Retrofit) -->
+    <string name="exercise2_title">Pizzas</string>
+    <string name="exercise2_empty">No hay pizzas disponibles.</string>
+    <string name="exercise2_load_error">Error al cargar las pizzas: %1$s</string>
+
+    <!-- Ejercicio 4: lista de películas (Retrofit + DevsAPIHub) -->
+    <string name="exercise4_title">Películas</string>
+    <string name="exercise4_empty">No hay películas disponibles.</string>
+    <string name="exercise4_load_error">Error al cargar las películas: %1$s</string>
+    <string name="exercise4_stars">★ %1$.1f</string>
+
+    <!-- Ejercicio 5: lista de publicaciones (Retrofit + JSONPlaceholder) -->
+    <string name="exercise5_title">Publicaciones</string>
+    <string name="exercise5_empty">No hay publicaciones disponibles.</string>
+    <string name="exercise5_load_error">Error al cargar las publicaciones: %1$s</string>
+
+    <!-- Ejercicio 6: lista de personajes (Retrofit + Rick and Morty) -->
+    <string name="exercise6_title">Personajes</string>
+    <string name="exercise6_empty">No hay personajes disponibles.</string>
+    <string name="exercise6_load_error">Error al cargar los personajes: %1$s</string>
+
+    <!-- Ejercicio 7: ciclo de vida de una Activity -->
+    <string name="exercise7_title">Ciclo de Vida</string>
+    <string name="exercise7_instructions">Observa el registro mientras: giras la pantalla, pulsas Inicio y vuelves, o pulsas Atrás. Cada acción llama a métodos distintos del ciclo de vida (también se ven en el Logcat con la etiqueta \"CicloDeVida\").</string>
+    <string name="exercise7_clear">Limpiar registro</string>
+
+    <!-- Ejercicio 8: lista de personajes (Retrofit + Los Simpson) -->
+    <string name="exercise8_title">Los Simpson</string>
+    <string name="exercise8_empty">No hay personajes disponibles.</string>
+    <string name="exercise8_load_error">Error al cargar los personajes: %1$s</string>
+    <string name="exercise8_detail_occupation">Ocupación: %1$s</string>
+    <string name="exercise8_detail_status">Estado: %1$s</string>
+    <string name="exercise8_detail_age">Edad: %1$s</string>
+    <string name="exercise8_detail_gender">Género: %1$s</string>
+    <string name="exercise8_detail_birthdate">Nacimiento: %1$s</string>
+    <string name="exercise8_detail_description">Descripción</string>
+    <string name="exercise8_detail_phrases">Frases célebres</string>
+
+    <!-- Ejercicio 3: preferencias de usuario -->
+    <string name="exercise3_title">Preferencias</string>
+    <string name="pref_name_hint">Nombre</string>
+    <string name="pref_save">Guardar</string>
+    <string name="pref_dark_mode">Modo oscuro</string>
+    <string name="pref_notifications">Notificaciones</string>
+    <string name="pref_saved">Preferencias guardadas</string>
+</resources>

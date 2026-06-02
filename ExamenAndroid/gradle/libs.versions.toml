@@ -1,0 +1,50 @@
+[versions]
+agp = "9.2.1"
+coreKtx = "1.18.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.14.0"
+activityKtx = "1.13.0"
+constraintlayout = "2.2.1"
+# Firebase: plugin de Google Services y BoM (gestiona las versiones de todas las libs de Firebase)
+googleServices = "4.4.4"
+firebaseBom = "34.14.0"
+# (sin uso) versión que añadió el Firebase Assistant para firebase-auth-ktx; no se referencia
+firebaseAuthKtx = "24.1.0"
+# Retrofit: cliente HTTP para consumir la API REST de pizzas (Ejercicio 2)
+retrofit = "2.11.0"
+# Interceptor de OkHttp para ver las peticiones/respuestas en el Logcat (depuración)
+okhttpLogging = "4.12.0"
+# Coil: carga de imágenes desde URL (las pizzas del Ejercicio 2 traen imagen)
+coil = "2.7.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+# BoM de Firebase: importa las versiones de todas las librerías de Firebase de forma compatible
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+# Authentication: sin versión porque la fija el BoM
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
+# Cloud Firestore: base de datos NoSQL en la nube. También hereda la versión del BoM.
+firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
+# Retrofit + conversor Gson (convierte el JSON de la API en objetos Kotlin) + logging
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+okhttp-logging = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttpLogging" }
+coil = { group = "io.coil-kt", name = "coil", version.ref = "coil" }
+# (sin uso) la añadió el Firebase Assistant; con el BoM moderno firebase-auth ya incluye las extensiones KTX
+firebase-auth-ktx = { group = "com.google.firebase", name = "firebase-auth-ktx", version.ref = "firebaseAuthKtx" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+# Plugin que procesa google-services.json y conecta la app con el proyecto de Firebase
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
+
