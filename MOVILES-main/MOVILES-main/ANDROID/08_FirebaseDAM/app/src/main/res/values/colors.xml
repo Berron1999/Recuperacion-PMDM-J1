@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="rojo_firebase">#FF5F5F</color>
+    <color name="azul_firebase">#86DBFF</color>
+    <color name="naranja_firebase">#FFB285</color>
+    <color name="gris_firebase">#D9D7D7</color>
+    <color name="verde_firebase">#639B83</color>
+    <color name="rosa_firebase">#C756A9</color>
+    <color name="azul2_firebase">#48AFD3</color>
+
+
+    <color name="bg_1">#56D1FB</color>
+    <color name="bg_2">#639B83</color>
+    <color name="bg_3">#FFD7F5</color>
+
+</resources>

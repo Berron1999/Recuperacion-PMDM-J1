@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MI CALCULADORA</string>
+    <string name="mi_calculadora">Mi Calculadora</string>
+    <string name="bienbenida">Bienvenidos a mi APP Calculadora</string>
+    <string name="pedir_n1">Introduzca el primer numero:</string>
+    <string name="pedir_n2">Introduzca el segundo numero:</string>
+    <string name="n1">Número 1</string>
+    <string name="n2">Número 2</string>
+    <string name="suma">Suma (+)</string>
+    <string name="resta">Resta (-)</string>
+    <string name="multiplicacion">Multiplicacion (x)</string>
+    <string name="division">Division (/)</string>
+    <string name="instruccion_resultado">El resultado de la operacion es: </string>
+    <!--Utilizo el %.2f para que me permita utilizar decimales y le pongo el .2 para que
+    me coja dos decimales-->
+    <string name="resultado_suma">La suma de %.2f + %.2f es %.2f</string>
+    <string name="res_resta">La resta de %.2f - %.2f es %.2f</string>
+    <string name="res_multi">La multiplicacion de %.2f x %.2f es %.2f</string>
+    <string name="res_div">La division de %.2f / %.2f es %.2f</string>
+    <string name="toastText">Debes introducir un valor numerico antes de hacer la operación.</string>
+    <string name="toastError">El segundo numero no puede ser cero</string>
+</resources>
+
