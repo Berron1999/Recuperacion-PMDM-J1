@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "891170102703",
+    "project_id": "examenandroidrepasologin",
+    "storage_bucket": "examenandroidrepasologin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891170102703:android:22aea6f029b5fd4495235a",
+        "android_client_info": {
+          "package_name": "com.example.examenandroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0QRQ05hcdPjCoJpEkbxC-L1BY3OBiKSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891170102703:android:e117e1a22752544595235a",
+        "android_client_info": {
+          "package_name": "org.iesch.repasojunio2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0QRQ05hcdPjCoJpEkbxC-L1BY3OBiKSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
